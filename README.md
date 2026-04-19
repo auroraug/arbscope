@@ -51,8 +51,8 @@
      │  Limitless     │         └─────────────────┘         └────────────────┘
      └────────────────┘
                             ┌─────────────────┐
-                            │    monitor/     │──── Polygon/Base
-                            │  chain.py       │──── BNB Chain RPC
+                            │    monitor/     │
+                            │  chain.py       │──── BNB/Polygon/Base Chain RPC
                             │  alerts.py      │──── Pushover API
                             └─────────────────┘
 ```
