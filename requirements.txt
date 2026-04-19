@@ -1,0 +1,15 @@
+# ── Core ────────────────────────────────────
+streamlit>=1.30.0
+pandas>=2.0.0
+aiohttp>=3.9.0
+
+# ── Database & Cache ────────────────────────
+redis>=5.0.0
+
+# ── On-chain Monitoring ─────────────────────
+web3>=6.0.0
+requests>=2.31.0
+
+# ── Optional: NLP Matching (future) ─────────
+# sentence-transformers>=2.2.0
+# scikit-learn>=1.3.0

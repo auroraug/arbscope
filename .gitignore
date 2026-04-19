@@ -1,0 +1,38 @@
+# ── Python ────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# ── Virtual Environment ──────────────────────
+.venv/
+venv/
+env/
+
+# ── IDE ──────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ── Environment Variables ────────────────────
+.env
+
+# ── Runtime Data (auto-generated) ────────────
+data/arbscope.db
+data/arbscope.db-wal
+data/arbscope.db-shm
+data/markets/*.json
+logs/*.log
+
+# ── Misc ─────────────────────────────────────
+*.bak
+*.tmp
+.antigravityignore
